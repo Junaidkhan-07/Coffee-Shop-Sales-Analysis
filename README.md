@@ -38,6 +38,12 @@ The goal is to transform raw sales data into meaningful insights that can suppor
 ## 📈 Analysis & Dashboard
 The project includes sales analysis through Excel Pivot Tables, charts, and an interactive dashboard to help understand business performance and trends.
 
+
+## 📸 Dashboard Preview
+
+![Coffee Shop Sales Dashboard](CSSOPS.png)
+
+
 ## 💡 Business Value
 The analysis can help coffee shop management:
 - Understand customer purchasing patterns.
